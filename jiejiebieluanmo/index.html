@@ -1,0 +1,881 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>姐姐别乱摸_轻喜剧短剧_都市情感喜剧</title>
+<meta name="description" content="姐姐别乱摸是轻喜剧短剧品牌官网，提供剧情介绍、角色图鉴、幕后花絮、剧集片单与用户互动，轻松解压笑点密集，适合都市通勤与周末追剧。">
+<meta name="keywords" content="姐姐别乱摸,轻喜剧短剧,都市情感喜剧">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.jiejiebiemomo.example/">
+<meta property="og:title" content="姐姐别乱摸_轻喜剧短剧_都市情感喜剧">
+<meta property="og:description" content="姐姐别乱摸轻喜剧短剧品牌官网，剧情介绍、角色图鉴、幕后花絮、片单推荐与观众互动。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#6c4bd4">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "姐姐别乱摸",
+  "url": "https://www.jiejiebiemomo.example/",
+  "description": "姐姐别乱摸轻喜剧短剧品牌官网，提供剧情介绍、角色图鉴、幕后花絮与片单推荐。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "姐姐别乱摸工作室",
+    "url": "https://www.jiejiebiemomo.example/",
+    "logo": "https://picsum.photos/seed/jiejie-logo/120/120"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#6c4bd4;
+  --brand-deep:#4a2fb0;
+  --brand-soft:#b9a7f2;
+  --accent:#f2637f;
+  --accent-soft:#ffd3dc;
+  --ink:#1d1a2b;
+  --ink-2:#3b3653;
+  --muted:#6b6683;
+  --line:#e3dff0;
+  --bg:#f6f4fb;
+  --card:#ffffff;
+  --mint:#2fb6a6;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(74,47,176,.10);
+  --shadow-hover:0 18px 44px rgba(74,47,176,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* 顶部进度条 */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand),var(--accent));z-index:120;transition:width .1s linear}
+
+/* 头部导航 */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(246,244,251,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.12rem;color:var(--brand-deep);letter-spacing:.5px}
+.logo .dot{
+  width:38px;height:38px;flex:0 0 38px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;box-shadow:var(--shadow)
+}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  font-size:.94rem;color:var(--ink-2);font-weight:600;transition:.2s
+}
+nav.main a:hover{background:#ece7fb;color:var(--brand-deep)}
+nav.main a.active{background:var(--brand);color:#fff}
+.toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:12px;
+  width:44px;height:44px;align-items:center;justify-content:center;font-size:1.2rem;color:var(--brand-deep)
+}
+@media(max-width:820px){
+  .toggle{display:flex;margin-left:auto}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:.5rem 4vw 1rem;display:none;margin-left:0}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem}
+  nav.main a{padding:.75rem .9rem}
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 500px at 78% -10%,rgba(108,75,212,.22),transparent 60%),
+    radial-gradient(900px 420px at 8% 10%,rgba(242,99,127,.16),transparent 60%),
+    linear-gradient(180deg,#fbfaff,#f1edfb);
+  padding:clamp(2.2rem,5vw,4.6rem) 0 clamp(2rem,4vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.hero .kicker{
+  display:inline-flex;align-items:center;gap:.45rem;font-size:.83rem;font-weight:700;
+  color:var(--brand-deep);background:#eae3fb;border:1px solid #d7cbf7;
+  padding:.32rem .8rem;border-radius:999px;margin-bottom:1rem
+}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.1rem);letter-spacing:-.5px}
+.hero h1 span{color:var(--brand)}
+.hero .lead{font-size:clamp(1rem,1.6vw,1.14rem);color:var(--ink-2);max-width:46ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.75rem 1.5rem;
+  font-weight:700;font-size:.96rem;border:1px solid transparent;transition:.22s
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:var(--shadow-hover)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-deep)}
+.btn-ghost:hover{border-color:var(--brand-soft);background:#f4f0ff}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.9rem}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--brand-deep);line-height:1.2}
+.hero-stats div span{font-size:.84rem;color:var(--muted)}
+.hero-art{position:relative}
+.hero-art img{border-radius:22px;box-shadow:var(--shadow-hover);object-fit:cover;aspect-ratio:4/3.05;width:100%}
+.hero-art .badge{
+  position:absolute;bottom:-14px;left:-10px;background:#fff;border-radius:16px;
+  padding:.65rem .95rem;box-shadow:var(--shadow);font-size:.84rem;font-weight:700;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;border:1px solid var(--line)
+}
+.hero-art .badge i{width:9px;height:9px;border-radius:50%;background:var(--accent);display:inline-block}
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-art{order:-1}
+}
+
+/* 通用 section */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.sec-head{max-width:66ch;margin-bottom:1.9rem}
+.sec-head .eyebrow{font-size:.8rem;font-weight:800;letter-spacing:2px;color:var(--accent);text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.45rem,2.8vw,2.05rem);margin-top:.35rem}
+.sec-head p{color:var(--muted);margin-bottom:0}
+.alt{background:linear-gradient(180deg,#fff,#f9f8fe);border-block:1px solid var(--line)}
+
+/* 剧情简介 */
+.intro-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(1.4rem,3vw,2.4rem)}
+.intro-text p{color:var(--ink-2)}
+.side-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);
+}
+.side-card h3{font-size:1.05rem;color:var(--brand-deep)}
+.side-card ul{margin:0;padding-left:1.1rem;color:var(--ink-2);font-size:.94rem}
+.side-card li{margin-bottom:.45rem}
+@media(max-width:860px){.intro-grid{grid-template-columns:1fr}}
+
+/* 角色图鉴 */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.15rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;display:flex;flex-direction:column
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:var(--brand-soft)}
+.card img{aspect-ratio:4/3;object-fit:cover;width:100%;background:#eae3fb}
+.card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.05rem;margin-bottom:.15rem}
+.card-body .role{font-size:.8rem;font-weight:700;color:var(--accent);margin-bottom:.5rem}
+.card-body p{font-size:.9rem;color:var(--muted);margin-bottom:.9rem}
+.card-actions{margin-top:auto;display:flex;gap:.5rem;flex-wrap:wrap}
+.chip-btn{
+  background:#f2eeff;border:1px solid #ded4fb;color:var(--brand-deep);border-radius:999px;
+  padding:.35rem .8rem;font-size:.82rem;font-weight:700;transition:.2s;display:inline-flex;align-items:center;gap:.3rem
+}
+.chip-btn:hover{background:#e3d9ff}
+.chip-btn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* 片单筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.2rem;align-items:center}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.45rem .9rem;min-width:230px;flex:1 1 230px;box-shadow:var(--shadow)
+}
+.search-box input{border:0;background:transparent;outline:none;flex:1;font-size:.94rem;color:var(--ink)}
+.search-box input::placeholder{color:#a49ec0}
+.tag-filter{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.45rem .95rem;font-size:.86rem;
+  font-weight:700;color:var(--ink-2);transition:.2s
+}
+.tag-filter:hover{border-color:var(--brand-soft);color:var(--brand-deep)}
+.tag-filter.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.episode-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(265px,1fr));gap:1.1rem}
+.ep{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  box-shadow:var(--shadow);transition:.25s;display:flex;flex-direction:column;gap:.5rem
+}
+.ep:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.ep .tags{display:flex;gap:.4rem;flex-wrap:wrap}
+.ep .tags span{font-size:.75rem;font-weight:700;background:#f2eeff;color:var(--brand-deep);border-radius:6px;padding:.15rem .5rem}
+.ep h3{font-size:1rem;margin:0}
+.ep p{font-size:.9rem;color:var(--muted);margin:0}
+.ep .meta{font-size:.8rem;color:#9a94b5;margin-top:auto}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 互动评论 */
+.comment-list{display:grid;gap:1rem;margin-bottom:1.2rem}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;box-shadow:var(--shadow)
+}
+.comment .who{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:.92rem;color:var(--brand-deep)}
+.comment .who small{font-weight:500;color:#9a94b5}
+.avatar{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--brand-soft),var(--accent-soft));display:grid;place-items:center;font-size:.8rem;color:#fff;font-weight:800}
+.comment p{margin:.6rem 0 .8rem;color:var(--ink-2);font-size:.94rem}
+.comment .row{display:flex;gap:.5rem;flex-wrap:wrap}
+.comment .hide{display:none}
+.comment .more{font-size:.9rem;color:var(--muted)}
+
+/* 幕后 */
+.behind-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center}
+.behind-grid img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.facts{display:grid;gap:.85rem}
+.fact{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem 1rem;display:flex;gap:.8rem;align-items:flex-start;box-shadow:var(--shadow)}
+.fact .num{font-weight:800;color:var(--brand);font-size:1.05rem;flex:0 0 auto}
+.fact p{margin:0;font-size:.93rem;color:var(--ink-2)}
+@media(max-width:860px){.behind-grid{grid-template-columns:1fr}}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;box-shadow:var(--shadow);
+  transition:.2s
+}
+details[open]{border-color:var(--brand-soft)}
+summary{cursor:pointer;font-weight:700;color:var(--brand-deep);list-style:none;display:flex;justify-content:space-between;gap:1rem;font-size:.96rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:800}
+details[open] summary::after{content:"－"}
+details p{margin:.8rem 0 0;color:var(--ink-2);font-size:.93rem}
+
+/* 订阅 */
+.subscribe{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 55%,var(--accent));
+  border-radius:24px;color:#fff;padding:clamp(1.6rem,4vw,2.8rem);text-align:center;box-shadow:var(--shadow-hover)
+}
+.subscribe h2{color:#fff}
+.subscribe p{color:rgba(255,255,255,.88);max-width:52ch;margin-inline:auto}
+.form-inline{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;margin-top:1.2rem}
+.form-inline input{
+  border-radius:999px;border:0;padding:.75rem 1.1rem;min-width:260px;font-size:.94rem;outline:none
+}
+.form-inline button{border-radius:999px;border:0;padding:.75rem 1.5rem;font-weight:700;background:#fff;color:var(--brand-deep);transition:.2s}
+.form-inline button:hover{background:var(--accent-soft)}
+
+/* 页脚 */
+footer.site{background:#241f39;color:#cfc9e6;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+footer.site ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+footer.site li{margin-bottom:.45rem}
+footer.site a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.83rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#a49ec0}
+@media(max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.foot-grid{grid-template-columns:1fr}}
+
+/* 浮动按钮 & toast */
+.floating{position:fixed;right:18px;bottom:18px;display:flex;flex-direction:column;gap:.6rem;z-index:110}
+.fbtn{
+  width:46px;height:46px;border-radius:50%;border:0;background:#fff;color:var(--brand-deep);
+  box-shadow:var(--shadow-hover);display:grid;place-items:center;font-size:1.05rem;font-weight:800;transition:.2s
+}
+.fbtn:hover{background:var(--brand);color:#fff}
+#toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#241f39;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:130;box-shadow:var(--shadow-hover)
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal{
+  position:fixed;inset:0;background:rgba(29,26,43,.55);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:140;backdrop-filter:blur(3px)
+}
+.modal.show{display:flex}
+.modal-card{
+  background:#fff;border-radius:20px;padding:1.6rem;max-width:460px;width:100%;box-shadow:var(--shadow-hover);
+  animation:pop .22s ease
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal-card h3{margin-top:0;color:var(--brand-deep)}
+.modal-card p{font-size:.93rem;color:var(--ink-2)}
+.modal-close{margin-top:1rem;width:100%}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="姐姐别乱摸 首页">
+      <span class="dot" aria-hidden="true">姐</span>
+      <span>姐姐别乱摸</span>
+    </a>
+    <button class="toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">剧情主线</a></li>
+        <li><a href="#cast">角色图鉴</a></li>
+        <li><a href="#episodes">片单筛选</a></li>
+        <li><a href="#behind">幕后制作</a></li>
+        <li><a href="#voices">观众声音</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#subscribe">追剧订阅</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">◆ 都市轻喜剧短剧厂牌</span>
+      <h1>姐姐别乱摸，<span>笑着把日子过顺</span></h1>
+      <p class="lead">《姐姐别乱摸》是一部以姐姐、弟弟和一群热心邻居为核心的轻喜剧短剧。它以办公室、便利店和合租客厅为主要舞台，把误会、错位与温柔揉成一个个短小精悍的故事。我们坚持每集三到八分钟，笑点直给、情绪真诚，适合通勤、午休和睡前追一追。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#episodes">浏览片单</a>
+        <a class="btn btn-ghost" href="#story">看看这部剧在讲什么</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong data-count="48">48</strong><span>已上线剧集</span></div>
+        <div><strong data-count="9.1">9.1</strong><span>观众平均评分</span></div>
+        <div><strong data-count="1260">1260</strong><span>万全网播放</span></div>
+      </div>
+    </div>
+    <div class="hero-art">
+      <img src="https://picsum.photos/seed/jiejie-hero/960/720" width="960" height="720" alt="姐姐别乱摸轻喜剧短剧主视觉：合租客厅里的姐弟与邻居们正围坐聊天">
+      <div class="badge"><i aria-hidden="true"></i> 每周四更新 · 轻喜剧短剧</div>
+    </div>
+  </div>
+</section>
+
+<section id="story">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Storyline</span>
+      <h2>剧情主线：一场关于边界感的喜剧练习</h2>
+      <p>《姐姐别乱摸》用轻松的方式聊一个很现实的题目——人与人之间如何保持恰当的距离。《姐姐别乱摸》里的“别乱摸”，既是姐姐口头上的提醒，也是整部剧对分寸感与尊重的温柔坚持。</p>
+    </div>
+    <div class="intro-grid">
+      <div class="intro-text reveal">
+        <p>故事从一次搬开始。三十岁的姐姐周予安在一间老旧公寓里租下三居室，为的是离新公司近一点。她没想到，第一个搬进来的室友是刚从老家来城市打拼的表弟林小满，第二个则是隔壁开便利店的热情邻居陈阿林。三个人作息不同、口味不同、说话方式也不同，于是每天都能碰出一点火花。</p>
+        <p>整部剧的节奏非常明快：开场三十秒设一个误会，中间两分钟用对话把误会推高，结尾用一个出人意料又善意的小动作把它解开。比如表弟把姐姐的收纳柜按颜色重新排好，却被误认为动了她私人物品；比如邻里群里一句无心的话，被解读成八卦；再比如姐姐为了给弟弟挡掉不靠谱的邀约，亲自出面，结果反而闹出更大的笑料。</p>
+        <p>轻喜剧短剧的好看，往往不在大场面，而在生活里那些“差一点点就尴尬”的瞬间。《姐姐别乱摸》把这种瞬间拍得克制又松弛：没有夸张的音效，没有大段的独白，人物只是顺着自己的性格做出选择，观众自然会笑。都市情感喜剧所需要的真实感，也来自这些细枝末节——冰箱里谁都不愿认领的那盒饭、洗衣机上贴的便利贴、深夜便利店门口亮着的灯。</p>
+        <p>随着剧情推进，人物关系也在悄悄变化。姐姐从“什么都自己扛”慢慢学会开口求助，表弟从怕麻烦别人变得愿意表达，邻居陈阿林则让整个楼道的氛围都热络起来。喜剧的底色是暖的，这是我们对《姐姐别乱摸》最基本的功课。</p>
+      </div>
+      <aside class="side-card reveal">
+        <h3>这部剧的四个关键词</h3>
+        <ul>
+          <li><strong>轻喜剧短剧：</strong>单集时长短、笑点密集，随时可看。</li>
+          <li><strong>都市情感喜剧：</strong>聚焦合租、职场与家庭关系。</li>
+          <li><strong>分寸感：</strong>“别乱摸”是所有笑点背后的温柔提醒。</li>
+          <li><strong>陪伴感：</strong>不煽情，但看完会想给家人打个电话。</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="cast" class="alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Characters</span>
+      <h2>角色图鉴：每个人都有自己的“别乱摸”时刻</h2>
+      <p>《姐姐别乱摸》的人物不做脸谱化处理。姐姐、弟弟、邻居、同事，每个人都在学习如何被理解。你可以为喜欢的角色点个赞，也可以把它收进自己的角色收藏夹。</p>
+    </div>
+    <div class="cards" id="castGrid">
+      <article class="card">
+        <img src="https://picsum.photos/seed/jiejie-cast1/640/480" width="640" height="480" alt="姐姐别乱摸角色周予安：职场姐姐在便利店门口看手机的剧照">
+        <div class="card-body">
+          <h3>周予安</h3>
+          <div class="role">姐姐 · 产品经理</div>
+          <p>嘴上强势，实际最护短。她的口头禅是“先别乱摸，说清楚再动”，成了全剧的标志句。</p>
+          <div class="card-actions">
+            <button class="chip-btn like" data-base="286" aria-pressed="false">♡ 点赞 <span class="n">286</span></button>
+            <button class="chip-btn fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://picsum.photos/seed/jiejie-cast2/640/480" width="640" height="480" alt="姐姐别乱摸角色林小满：表弟在超市货架前认真挑东西的剧照">
+        <div class="card-body">
+          <h3>林小满</h3>
+          <div class="role">弟弟 · 实习生</div>
+          <p>老实又容易焦虑，常常因为“想帮忙”而把简单的事情弄复杂，是笑点的主要来源。</p>
+          <div class="card-actions">
+            <button class="chip-btn like" data-base="194" aria-pressed="false">♡ 点赞 <span class="n">194</span></button>
+            <button class="chip-btn fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://picsum.photos/seed/jiejie-cast3/640/480" width="640" height="480" alt="姐姐别乱摸角色陈阿林：便利店老板在收银台后笑着招呼客人的剧照">
+        <div class="card-body">
+          <h3>陈阿林</h3>
+          <div class="role">邻居 · 便利店老板</div>
+          <p>全楼的“情报中心”，爱管事但从不越界，总能在关键时刻递上一碗热汤。</p>
+          <div class="card-actions">
+            <button class="chip-btn like" data-base="231" aria-pressed="false">♡ 点赞 <span class="n">231</span></button>
+            <button class="chip-btn fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://picsum.photos/seed/jiejie-cast4/640/480" width="640" height="480" alt="姐姐别乱摸角色苏念：新同事在办公室工位上展示方案手稿的剧照">
+        <div class="card-body">
+          <h3>苏念</h3>
+          <div class="role">同事 · 设计师</div>
+          <p>话少但句句精准，擅长用一张便利贴化解职场尴尬，是剧里“高能低噪”的存在。</p>
+          <div class="card-actions">
+            <button class="chip-btn like" data-base="158" aria-pressed="false">♡ 点赞 <span class="n">158</span></button>
+            <button class="chip-btn fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="episodes">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Episodes</span>
+      <h2>片单筛选：按主题挑一集今晚看</h2>
+      <p>输入关键词或点击标签，快速找到符合心情的那一集。姐姐别乱摸的片单持续更新，每一集都可以独立观看。</p>
+    </div>
+    <div class="filters">
+      <label class="search-box">
+        <span aria-hidden="true">🔍</span>
+        <input type="search" id="epSearch" placeholder="搜索片名、主题或关键词" aria-label="搜索剧集">
+      </label>
+      <button class="tag-filter active" data-tag="全部">全部</button>
+      <button class="tag-filter" data-tag="合租">合租</button>
+      <button class="tag-filter" data-tag="职场">职场</button>
+      <button class="tag-filter" data-tag="邻里">邻里</button>
+      <button class="tag-filter" data-tag="家庭">家庭</button>
+    </div>
+    <div class="episode-grid" id="epGrid">
+      <article class="ep" data-tags="合租 家庭">
+        <div class="tags"><span>合租</span><span>家庭</span></div>
+        <h3>第1集 · 冰箱里的无名饭盒</h3>
+        <p>一盒无人认领的饭，引出三个人的口味与习惯之争，姐姐第一次说出那句“别乱摸”。</p>
+        <div class="meta">时长 4分32秒 · 轻喜剧短剧</div>
+      </article>
+      <article class="ep" data-tags="职场">
+        <div class="tags"><span>职场</span></div>
+        <h3>第5集 · 便利贴上的方案</h3>
+        <p>苏念用七张便利贴给姐姐改完汇报稿，会议室的紧张气氛被一句玩笑松开。</p>
+        <div class="meta">时长 6分08秒 · 都市情感喜剧</div>
+      </article>
+      <article class="ep" data-tags="邻里">
+        <div class="tags"><span>邻里</span></div>
+        <h3>第9集 · 走廊里的乌龙群聊</h3>
+        <p>陈阿林在群里发错一张照片，整栋楼的误会像雪球一样滚大，最后靠一碗汤收场。</p>
+        <div class="meta">时长 5分20秒 · 轻喜剧短剧</div>
+      </article>
+      <article class="ep" data-tags="家庭 合租">
+        <div class="tags"><span>家庭</span><span>合租</span></div>
+        <h3>第14集 · 洗衣机便利贴战争</h3>
+        <p>表弟为了表达体贴，给每件衣服都贴了标签，姐姐的耐心被推到了最后一格。</p>
+        <div class="meta">时长 4分55秒 · 都市情感喜剧</div>
+      </article>
+      <article class="ep" data-tags="职场 邻里">
+        <div class="tags"><span>职场</span><span>邻里</span></div>
+        <h3>第21集 · 深夜便利店的灯光</h3>
+        <p>加班到末班车的姐姐遇到关店前的阿林，两个人聊起“到底该不该替家人做决定”。</p>
+        <div class="meta">时长 7分12秒 · 轻喜剧短剧</div>
+      </article>
+      <article class="ep" data-tags="家庭">
+        <div class="tags"><span>家庭</span></div>
+        <h3>第27集 · 一通没说完的电话</h3>
+        <p>老家的电话打到一半断了线，弟弟第一次主动向姐姐道歉，剧情 quietly 走向温暖。</p>
+        <div class="meta">时长 5分40秒 · 都市情感喜剧</div>
+      </article>
+      <article class="ep" data-tags="合租">
+        <div class="tags"><span>合租</span></div>
+        <h3>第33集 · 客厅里的三把椅子</h3>
+        <p>三个人为了“谁有权决定客厅怎么摆”开了场辩论会，笑点全在嘴硬上。</p>
+        <div class="meta">时长 6分22秒 · 轻喜剧短剧</div>
+      </article>
+      <article class="ep" data-tags="职场 家庭">
+        <div class="tags"><span>职场</span><span>家庭</span></div>
+        <h3>第41集 · 姐姐也会累</h3>
+        <p>一贯扛事的姐姐终于说出了“我需要帮忙”，全剧最安静也最有力量的一集。</p>
+        <div class="meta">时长 8分01秒 · 都市情感喜剧</div>
+      </article>
+      <div class="empty" id="epEmpty" hidden>没有找到匹配的剧集，换个关键词试试。</div>
+    </div>
+  </div>
+</section>
+
+<section id="behind" class="alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Behind the scenes</span>
+      <h2>幕后制作：短剧也可以很讲究</h2>
+      <p>《姐姐别乱摸》从场景到声音都走“真实优先”的路线。我们相信，轻喜剧短剧的质感来自对生活细节的尊重。</p>
+    </div>
+    <div class="behind-grid">
+      <div class="reveal">
+        <img src="https://picsum.photos/seed/jiejie-behind/800/640" width="800" height="640" alt="姐姐别乱摸拍摄现场：导演与演员在合租客厅布景中走位排练">
+      </div>
+      <div class="facts reveal">
+        <div class="fact"><span class="num">01</span><p><strong>实景占七成。</strong>合租客厅、便利店与办公工位都选在城市真实空间拍摄，观众看到的杂物与灯光，都是生活本来的样子。</p></div>
+        <div class="fact"><span class="num">02</span><p><strong>一条过优先。</strong>鼓励演员在台词的骨架下自然接梗，保留笑到一半的停顿，让都市情感喜剧更松弛。</p></div>
+        <div class="fact"><span class="num">03</span><p><strong>声音做减法。</strong>不堆罐头笑声，环境音只留冰箱、走廊与街边的低鸣，让“姐姐别乱摸”这句台词自然落下。</p></div>
+        <div class="fact"><span class="num">04</span><p><strong>每集一个具体物件。</strong>饭盒、便利贴、群聊截图、三把椅子，物件既推动剧情，也承载人物关系的变化。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="voices">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Audience voices</span>
+      <h2>观众声音：被什么逗笑，又被什么戳中</h2>
+      <p>来自评论区的真实反馈整理。《姐姐别乱摸》的轻喜剧短剧风格，被观众总结成三个词：好笑、真实、不冒犯。</p>
+    </div>
+    <div class="comment-list" id="commentList">
+      <div class="comment">
+        <div class="who"><span class="avatar" aria-hidden="true">李</span>加班小圆 <small>· 追更到第41集</small></div>
+        <p>最喜欢“姐姐也会累”那集。都市情感喜剧很少这么认真地讲一个人终于肯求助，笑着笑着就有点想哭。</p>
+        <div class="row">
+          <button class="chip-btn like" data-base="96" aria-pressed="false">♡ 点赞 <span class="n">96</span></button>
+          <button class="chip-btn fav" aria-pressed="false">☆ 收藏</button>
+          <button class="chip-btn reply" aria-expanded="false">💬 展开回复</button>
+        </div>
+        <p class="more hide">回复：同感！那句“我需要帮忙”说出口的时候，屏幕都安静了。</p>
+      </div>
+      <div class="comment">
+        <div class="who"><span class="avatar" aria-hidden="true">陈</span>楼下阿林 <small>· 便利店常住人口</small></div>
+        <p>作为职场社畜，看轻喜剧短剧最怕尴尬，这部刚好。姐姐别乱摸的节奏舒服，台词不端着，一顿饭时间能看两集。</p>
+        <div class="row">
+          <button class="chip-btn like" data-base="72" aria-pressed="false">♡ 点赞 <span class="n">72</span></button>
+          <button class="chip-btn fav" aria-pressed="false">☆ 收藏</button>
+          <button class="chip-btn reply" aria-expanded="false">💬 展开回复</button>
+        </div>
+        <p class="more hide">回复：便利店夜戏的灯光太对味了，我也想有这样一个邻居。</p>
+      </div>
+      <div class="comment">
+        <div class="who"><span class="avatar" aria-hidden="true">苏</span>设计组小苏 <small>· 偏爱邻里题材</small></div>
+        <p>“走廊里的乌龙群聊”这集把邻里关系写得很温和。姐姐别乱摸的品牌调性很稳，不靠打闹和夸张博笑点。</p>
+        <div class="row">
+          <button class="chip-btn like" data-base="58" aria-pressed="false">♡ 点赞 <span class="n">58</span></button>
+          <button class="chip-btn fav" aria-pressed="false">☆ 收藏</button>
+          <button class="chip-btn reply" aria-expanded="false">💬 展开回复</button>
+        </div>
+        <p class="more hide">回复：同偏邻里题材，陈阿林不该是配角，是这部轻喜剧短剧的秘密武器。</p>
+      </div>
+    </div>
+    <div class="comment" style="max-width:760px">
+      <div class="who"><span class="avatar" aria-hidden="true">我</span>留言区小助手 <small>· 想说说你的感受？</small></div>
+      <p class="more">我们欢迎关于剧情、表演与制作的认真讨论，分享你对都市情感喜剧的理解，或者告诉我下一季你希望看到什么。</p>
+      <div class="row">
+        <button class="chip-btn" id="shareBtn">🔗 复制本页链接</button>
+        <button class="chip-btn" id="entryBtn">✍️ 投稿入口</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">FAQ</span>
+      <h2>常见问题</h2>
+      <p>关于观看、更新与合作的常见疑问，先在这里找找答案。</p>
+    </div>
+    <div class="faq reveal">
+      <details open>
+        <summary>《姐姐别乱摸》多久更新一次？</summary>
+        <p>常规更新节奏是每周四晚八点上线一集，特殊档期会提前预告。每集时长一般控制在三到八分钟，属于典型的轻喜剧短剧节奏，适合碎片时间观看。</p>
+      </details>
+      <details>
+        <summary>没看过前面的剧情，可以直接看后面的集数吗？</summary>
+        <p>可以。虽然《姐姐别乱摸》有一条连续的人物成长线，但每集都有完整的起承转合，单独观看也能理解。想补齐关系变化，建议从第1、14、41集开始。</p>
+      </details>
+      <details>
+        <summary>为什么品牌叫“姐姐别乱摸”？</summary>
+        <p>这句台词是姐姐周予安的口头禅，最初只是提醒室友别动她的东西，后来变成全剧对分寸感与尊重的温柔表达。我们把它作为品牌名，希望观众看到都市情感喜剧里那种既好笑又不冒犯的相处方式。</p>
+      </details>
+      <details>
+        <summary>可以在哪里看到完整剧集？</summary>
+        <p>官方渠道与授权平台会同步更新，具体排期与清晰度以各平台公告为准。若想第一时间收到提醒，可在本页留下邮箱订阅追剧通知。</p>
+      </details>
+      <details>
+        <summary>有合作或投稿需求怎么联系？</summary>
+        <p>品牌联名、场景植入与短剧剧本投稿均可通过本页的“投稿入口”提交，我们通常会在五个工作日内回复。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="subscribe">
+  <div class="wrap">
+    <div class="subscribe reveal">
+      <h2>追剧订阅：新一集上线时提醒你</h2>
+      <p>留下邮箱，接收《姐姐别乱摸》更新提醒、幕后花絮与片单推荐。我们只发送与轻喜剧短剧相关的内容，绝不打扰。</p>
+      <form class="form-inline" id="subForm" novalidate>
+        <input type="email" id="subEmail" placeholder="你的邮箱地址" aria-label="邮箱地址" required>
+        <button type="submit">立即订阅</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>姐姐别乱摸</h3>
+        <p style="font-size:.9rem;color:#b8b1d6;max-width:34ch">城市轻喜剧短剧厂牌，专注都市情感喜剧与邻里家庭题材，用轻松的方式讲认真的生活。</p>
+      </div>
+      <div>
+        <h3>内容</h3>
+        <ul>
+          <li><a href="#story">剧情主线</a></li>
+          <li><a href="#episodes">片单筛选</a></li>
+          <li><a href="#cast">角色图鉴</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>幕后</h3>
+        <ul>
+          <li><a href="#behind">制作特辑</a></li>
+          <li><a href="#voices">观众声音</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li><a href="#subscribe">追剧订阅</a></li>
+          <li><button class="chip-btn" id="footEntry" style="margin-top:.2rem">投稿与合作</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 姐姐别乱摸工作室 · 本页内容用于品牌展示</span>
+      <span>关键词：姐姐别乱摸 / 轻喜剧短剧 / 都市情感喜剧</span>
+    </div>
+  </div>
+</footer>
+
+<div class="floating">
+  <button class="fbtn" id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <h3 id="modalTitle">投稿与合作</h3>
+    <p id="modalBody">请将剧本梗概、合作意向与联系方式发送至 hello@jiejiebiemomo.example。我们关注轻喜剧短剧与都市情感喜剧方向的内容，五个工作日内回复。</p>
+    <button class="btn btn-primary modal-close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 820){
+      nav.classList.remove('open');
+      toggle.textContent = '☰';
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 滚动进度 + 导航高亮 */
+  var bar = document.getElementById('progress');
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function onScroll(){
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    bar.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%';
+    var idx = 0;
+    for(var i = 0; i < sections.length; i++){
+      if(sections[i] && sections[i].getBoundingClientRect().top <= 120){ idx = i; }
+    }
+    links.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  /* 点赞与收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var on = likeBtn.classList.toggle('on');
+      var base = parseInt(likeBtn.dataset.base || '0', 10);
+      var n = likeBtn.querySelector('.n');
+      likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      likeBtn.innerHTML = (on ? '♥ 已赞 ' : '♡ 点赞 ') + '<span class="n">' + (base + (on ? 1 : 0)) + '</span>';
+      showToast(on ? '已点赞，谢谢你的支持' : '已取消点赞');
+      return;
+    }
+    var favBtn = e.target.closest('.fav');
+    if(favBtn){
+      var favOn = favBtn.classList.toggle('on');
+      favBtn.setAttribute('aria-pressed', favOn ? 'true' : 'false');
+      favBtn.textContent = favOn ? '★ 已收藏' : '☆ 收藏';
+      showToast(favOn ? '已加入我的角色收藏' : '已取消收藏');
+      return;
+    }
+    var replyBtn = e.target.closest('.reply');
+    if(replyBtn){
+      var comment = replyBtn.closest('.comment');
+      var more = comment.querySelector('.more');
+      var expand = more.classList.toggle('hide');
+      replyBtn.setAttribute('aria-expanded', expand ? 'false' : 'true');
+      replyBtn.textContent = expand ? '💬 展开回复' : '💬 收起回复';
+      return;
+    }
+  });
+
+  /* 片单筛选 */
+  var search = document.getElementById('epSearch');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-filter'));
+  var eps = Array.prototype.slice.call(document.querySelectorAll('#epGrid .ep'));
+  var empty = document.getElementById('epEmpty');
+  var currentTag = '全部';
+  function applyFilter(){
+    var q = (search.value || '').trim().toLowerCase();
+    var shown = 0;
+    eps.forEach(function(ep){
+      var text = (ep.textContent + ' ' + ep.dataset.tags).toLowerCase();
+      var tagOk = currentTag === '全部' || ep.dataset.tags.indexOf(currentTag) > -1;
+      var qOk = !q || text.indexOf(q) > -1;
+      var vis = tagOk && qOk;
+      ep.style.display = vis ? '' : 'none';
+      if(vis) shown++;
+    });
+    empty.hidden = shown > 0;
+  }
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.dataset.tag;
+      applyFilter();
+      showToast('已筛选：' + currentTag);
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制'); }catch(err){ showToast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    modal.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  document.getElementById('entryBtn').addEventListener('click', function(){
+    openModal('投稿入口','欢迎投稿短剧剧本、角色小传或观剧笔记，发送至 hello@jiejiebiemomo.example，标题请注明“轻喜剧短剧投稿”。五个工作日内回复。');
+  });
+  document.getElementById('footEntry').addEventListener('click', function(){
+    openModal('投稿与合作','品牌联名、场景植入与内容合作请发送需求概述至 hello@jiejiebiemomo.example，我们会根据你的场景与预算提供方案。');
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){ modal.classList.remove('show'); });
+  modal.addEventListener('click', function(e){ if(e.target === modal) modal.classList.remove('show'); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') modal.classList.remove('show'); });
+
+  /* 订阅表单 */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = document.getElementById('subEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    showToast('订阅成功，新一集上线会提醒你');
+    this.reset();
+  });
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 滚动显现 */
+  var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+    });
+  }, {threshold:.12}) : null;
+  document.querySelectorAll('.reveal').forEach(function(el){
+    if(io){ io.observe(el); } else { el.classList.add('in'); }
+  });
+
+  /* 数字滚动 */
+  var statsDone = false;
+  function animateStats(){
+    if(statsDone) return;
+    statsDone = true;
+    document.querySelectorAll('.hero-stats strong').forEach(function(el){
+      var target = parseFloat(el.dataset.count);
+      var dec = String(target).indexOf('.') > -1 ? 1 : 0;
+      var start = null, dur = 1200;
+      function step(ts){
+        if(!start) start = ts;
+        var p = Math.min((ts - start) / dur, 1);
+        var val = target * (1 - Math.pow(1 - p, 3));
+        el.textContent = dec ? val.toFixed(1) : Math.round(val);
+        if(p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    });
+  }
+  if('IntersectionObserver' in window){
+    var so = new IntersectionObserver(function(en){
+      if(en[0].isIntersecting){ animateStats(); so.disconnect(); }
+    }, {threshold:.4});
+    so.observe(document.querySelector('.hero-stats'));
+  } else { animateStats(); }
+})();
+</script>
+</body>
+</html>
